@@ -1,0 +1,38 @@
+[
+  {
+    "slide": 1,
+    "src": "assets/presentation-preview/slide-01.png"
+  },
+  {
+    "slide": 2,
+    "src": "assets/presentation-preview/slide-02.png"
+  },
+  {
+    "slide": 3,
+    "src": "assets/presentation-preview/slide-03.png"
+  },
+  {
+    "slide": 4,
+    "src": "assets/presentation-preview/slide-04.png"
+  },
+  {
+    "slide": 5,
+    "src": "assets/presentation-preview/slide-05.png"
+  },
+  {
+    "slide": 6,
+    "src": "assets/presentation-preview/slide-06.png"
+  },
+  {
+    "slide": 7,
+    "src": "assets/presentation-preview/slide-07.png"
+  },
+  {
+    "slide": 8,
+    "src": "assets/presentation-preview/slide-08.png"
+  },
+  {
+    "slide": 9,
+    "src": "assets/presentation-preview/slide-09.png"
+  }
+]

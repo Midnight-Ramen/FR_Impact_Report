@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forest Ridge STEM + Innovation Impact Report</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Impact report header">
+      <a class="brand" href="#top" aria-label="Forest Ridge impact report home">
+        <span class="brand-mark">FR</span>
+        <span>Impact Report</span>
+      </a>
+      <nav aria-label="Report sections">
+        <a href="#courses">Courses</a>
+        <a href="#evidence">Evidence</a>
+        <a href="#alignment">Alignment</a>
+        <a href="#next">Next Steps</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <img src="assets/campus-hero.png" alt="Aerial view of the Forest Ridge campus with trees, buildings, and Lake Washington in the distance" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Forest Ridge School of the Sacred Heart</p>
+          <h1><span>STEM + Innovation</span><span>Impact Report</span></h1>
+          <p>
+            End-of-year evidence from student reflection forms across makerspace, robotics,
+            drones, automation, game design, AR, and creative coding.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#evidence">View Findings</a>
+            <button type="button" id="printReport">Print</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="summary-band" aria-label="Summary metrics">
+        <div class="summary-grid" id="summaryGrid"></div>
+      </section>
+
+      <section class="section intro-section">
+        <div class="section-kicker">Executive Summary</div>
+        <div class="intro-grid">
+          <div>
+            <h2>Students built confidence by making real things for real audiences.</h2>
+            <p>
+              The strongest evidence is student language about persistence, creative freedom,
+              building for teachers, coding robots and drones, designing interactive worlds,
+              and using tools that were new to them at the start of the course.
+            </p>
+          </div>
+          <div class="callout">
+            <span>High alignment</span>
+            <strong>Ignite Curiosity, Creativity and Purpose</strong>
+            <p>
+              The program directly supports inquiry, student choice, multidisciplinary learning,
+              emerging technology, and innovative problem solving.
+            </p>
+          </div>
+        </div>
+        <div class="deck-callout">
+          <div class="deck-callout-header">
+            <div>
+              <span>Presentation Version</span>
+              <strong>Use the slide deck for meetings, sharing, or end-of-year storytelling.</strong>
+            </div>
+            <a class="deck-download" href="Tech%20%26%20Innovation%20Courses%20Impact%20Report%2025-26.pptx" download>Download PPTX</a>
+          </div>
+          <div class="deck-embed" aria-label="Embedded presentation preview">
+            <div class="deck-frame">
+              <img id="deckPreviewImage" src="assets/presentation-preview/slide-01.png" alt="Presentation slide 1 preview" />
+            </div>
+            <div class="deck-controls">
+              <button type="button" id="prevSlide" aria-label="Previous slide">‹</button>
+              <span id="deckSlideStatus">Slide 1 of 9</span>
+              <button type="button" id="nextSlide" aria-label="Next slide">›</button>
+            </div>
+            <div class="deck-thumbs" id="deckThumbs"></div>
+          </div>
+        </div>
+        <noscript>
+          <div class="deck-callout">
+            <span>Presentation Version</span>
+            <strong>Use the slide deck for meetings, sharing, or end-of-year storytelling.</strong>
+            <a class="deck-download" href="Tech%20%26%20Innovation%20Courses%20Impact%20Report%2025-26.pptx" download>Download PPTX</a>
+          </div>
+        </noscript>
+      </section>
+
+      <section class="section course-section" id="courses">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Course Context</div>
+            <h2>What Students Were Asked To Design, Build, And Lead</h2>
+          </div>
+          <p>
+            Course descriptions from the Innovation Lab open-house deck clarify the learning
+            goals behind the reflection data and enrollment numbers.
+          </p>
+        </div>
+        <div class="course-context-grid" id="courseContextGrid"></div>
+      </section>
+
+      <section class="section" id="evidence">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Evidence From Forms</div>
+            <h2>What Students Experienced</h2>
+          </div>
+          <p>
+            Aggregated from six reflection exports. Names and emails were excluded from the report.
+          </p>
+        </div>
+        <div class="chart-grid">
+          <article class="panel">
+            <h3>Overall Experience</h3>
+            <div id="experienceChart" class="bar-chart" aria-label="Overall experience chart"></div>
+          </article>
+          <article class="panel">
+            <h3>Student Enrollment by Offering</h3>
+            <div id="courseChart" class="course-chart" aria-label="Student enrollment by offering chart"></div>
+          </article>
+        </div>
+        <div class="evidence-grid" id="evidenceGrid"></div>
+      </section>
+
+      <section class="section dark-section">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Student Voice</div>
+            <h2>Patterns That Repeated Across Courses</h2>
+          </div>
+          <p>Short anonymized excerpts are included as evidence, not as individual evaluations.</p>
+        </div>
+        <div class="voice-grid" id="voiceGrid"></div>
+      </section>
+
+      <section class="section" id="alignment">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Strategic + Sacred Heart Alignment</div>
+            <h2>Where the Work Connects</h2>
+          </div>
+          <p>
+            Compared with the Strategic Framework, Portrait of a Graduate, and 2020 Goals and
+            Criteria for Sacred Heart Schools.
+          </p>
+        </div>
+        <div class="alignment-grid" id="alignmentGrid"></div>
+        <div class="goals-strip" id="goalsStrip"></div>
+      </section>
+
+      <section class="section next-section" id="next">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Improvement Priorities</div>
+            <h2>Where the Program Can Grow Next</h2>
+          </div>
+          <p>These priorities come from recurring student feedback and framework gaps.</p>
+        </div>
+        <div class="next-grid" id="nextGrid"></div>
+      </section>
+
+      <section class="section closing-section">
+        <div>
+          <div class="section-kicker">Bottom Line</div>
+          <h2>Impact is strongest when students move from tool use to purpose-driven invention.</h2>
+        </div>
+        <p>
+          The 2025-26 reflections show joyful engagement and meaningful growth. The next step is
+          to preserve the creative freedom students value while adding clearer launch instruction,
+          longer build cycles, reliable equipment, and deeper community-impact challenges.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Sources: 2025-26 student reflection forms; Innovation Lab course descriptions;
+        Forest Ridge Strategic Framework 2021-2026; 2020 Goals and Criteria for Sacred Heart Schools.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
